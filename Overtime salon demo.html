@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frizerski salon Overtime · Novi Sad</title>
+<meta name="description" content="Frizerski salon Overtime na Grbavici u Novom Sadu. Šišanje, farbanje, balayage, lokne, svečane frizure i organski keratin. Wella professional, od 2009.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#5b2a6e; --plum-dark:#3d1a4b; --lilac:#ece3f1; --lilac-2:#f7f2fa;
+  --ink:#2a2230; --muted:#6f6577; --line:#e4dbe9; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Great Vibes",cursive;font-size:34px;color:var(--plum);line-height:1}
+.nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
+.nav-links a:hover{color:var(--plum)}
+.nav-call{background:var(--plum);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600}
+@media(max-width:720px){.nav-links{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--lilac-2) 0%,var(--lilac) 100%);padding:72px 0 80px;text-align:center;position:relative;overflow:hidden}
+.hero::after{content:"⌛";position:absolute;right:-20px;bottom:-40px;font-size:220px;opacity:.06}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--plum);font-weight:600}
+.hero h1{font-family:"Great Vibes",cursive;font-weight:400;font-size:clamp(64px,14vw,120px);color:var(--plum-dark);line-height:1.05;margin:12px 0 4px}
+.hero p.sub{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,4vw,26px);color:var(--muted);margin-bottom:28px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--plum);color:#fff;box-shadow:0 8px 24px rgba(91,42,110,.25)}
+.btn-ghost{background:#fff;color:var(--plum);border:1.5px solid var(--plum)}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:32px;font-size:13px;color:var(--muted)}
+.badges span{background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px}
+
+/* sections */
+section{padding:72px 0}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(32px,6vw,44px);font-weight:600;color:var(--plum-dark);text-align:center;margin-bottom:8px}
+.lead{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 40px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.card .ic{font-size:26px;margin-bottom:10px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--muted)}
+.card.new{border-color:var(--plum);position:relative}
+.tag{position:absolute;top:14px;right:14px;background:var(--plum);color:#fff;font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.05em}
+
+/* price */
+.prices{background:var(--lilac-2)}
+.plist{max-width:560px;margin:0 auto;background:#fff;border-radius:16px;padding:8px 24px;border:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row:last-child{border-bottom:0}
+.row b{color:var(--plum);white-space:nowrap}
+.note{text-align:center;font-size:13px;color:var(--muted);margin-top:16px}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g{aspect-ratio:3/4;border-radius:12px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:600;font-size:14px;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.g1{background:linear-gradient(160deg,#f3dca8,#c99a52)}
+.g2{background:linear-gradient(160deg,#8a5a3c,#4a2c1d)}
+.g3{background:linear-gradient(160deg,#ece3cf,#b8a688)}
+.g4{background:linear-gradient(160deg,#e9b36b,#9a5b22)}
+.g5{background:linear-gradient(160deg,#d9744a,#8f3a1c)}
+.g6{background:linear-gradient(160deg,#f7ecc4,#d6bd78)}
+@media(max-width:520px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.ig{text-align:center;margin-top:24px}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-box{background:linear-gradient(160deg,var(--plum),var(--plum-dark));color:#fff;border-radius:20px;padding:40px;text-align:center}
+.about-box .big{font-family:"Cormorant Garamond",serif;font-size:64px;line-height:1}
+.about-box .script{font-family:"Great Vibes",cursive;font-size:36px;margin-top:8px}
+.about h2{text-align:left}
+.about p{color:var(--muted);margin-bottom:12px}
+@media(max-width:720px){.about{grid-template-columns:1fr}.about h2{text-align:center}}
+
+/* contact */
+.contact{background:var(--lilac-2)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:720px){.cgrid{grid-template-columns:1fr}}
+.info{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.info h3{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--plum);margin:0 0 10px}
+.info .block{margin-bottom:22px}
+.hours div{display:flex;justify-content:space-between;padding:4px 0;font-size:15px}
+.hours .closed{color:var(--muted)}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:320px}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+
+footer{background:var(--plum-dark);color:#d9c9e2;text-align:center;padding:32px 20px;font-size:13px}
+footer .logo{color:#fff;font-size:30px;display:block;margin-bottom:6px}
+
+/* floating call (mobile) */
+.fab{position:fixed;bottom:16px;left:16px;right:16px;display:none;z-index:20}
+@media(max-width:720px){.fab{display:flex;gap:10px}.fab a{flex:1;justify-content:center}body{padding-bottom:84px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Overtime</a>
+    <nav class="nav-links">
+      <a href="#usluge">Usluge</a>
+      <a href="#cenovnik">Cenovnik</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+38121447886" class="nav-call">Zakaži</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Frizerski salon · Grbavica, Novi Sad</div>
+    <h1>Overtime</h1>
+    <p class="sub">Vaša kosa u sigurnim rukama, od 2009.</p>
+    <div class="btns">
+      <a href="tel:+38121447886" class="btn btn-primary">📞 Zakaži: 021 447 886</a>
+      <a href="#galerija" class="btn btn-ghost">Pogledaj radove</a>
+    </div>
+    <div class="badges">
+      <span>💜 Wella Professionals</span>
+      <span>⌛ Od 2009. godine</span>
+      <span>📍 Alekse Šantića 5</span>
+    </div>
+  </div>
+</div>
+
+<section id="usluge">
+  <div class="wrap">
+    <h2>Usluge</h2>
+    <p class="lead">Od svakodnevnog šišanja do svečane frizure, sa profesionalnim Wella preparatima.</p>
+    <div class="services">
+      <div class="card"><div class="ic">✂️</div><h3>Šišanje i feniranje</h3><p>Moderno šišanje prilagođeno vašem licu i tipu kose.</p></div>
+      <div class="card"><div class="ic">🎨</div><h3>Farbanje</h3><p>Pune boje, osveženje izrasta i korekcija boje.</p></div>
+      <div class="card"><div class="ic">✨</div><h3>Pramenovi i balayage</h3><p>Prirodni prelazi, blond nijanse i karamel tonovi.</p></div>
+      <div class="card"><div class="ic">〰️</div><h3>Lokne i talasi</h3><p>Holivudski talasi i lokne koje traju ceo dan.</p></div>
+      <div class="card"><div class="ic">👰</div><h3>Svečane frizure</h3><p>Punđe i frizure za venčanja, mature i proslave.</p></div>
+      <div class="card new"><span class="tag">NOVO</span><div class="ic">🌿</div><h3>Organski keratin</h3><p>Hop organski keratinski tretman za glatku i zdravu kosu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cenovnik" class="prices">
+  <div class="wrap">
+    <h2>Cenovnik</h2>
+    <p class="lead">Okvirne cene. Tačnu cenu dobijate u salonu, zavisno od dužine i gustine kose.</p>
+    <div class="plist">
+      <div class="row"><span>Žensko šišanje</span><b>od 1.500 din</b></div>
+      <div class="row"><span>Feniranje</span><b>od 1.000 din</b></div>
+      <div class="row"><span>Farbanje (izrast)</span><b>od 3.000 din</b></div>
+      <div class="row"><span>Pramenovi / balayage</span><b>od 6.000 din</b></div>
+      <div class="row"><span>Lokne</span><b>od 1.500 din</b></div>
+      <div class="row"><span>Svečana frizura</span><b>od 3.000 din</b></div>
+      <div class="row"><span>Organski keratin</span><b>od 6.000 din</b></div>
+    </div>
+    <p class="note">Za zakazivanje pozovite 021 447 886</p>
+  </div>
+</section>
+
+<section id="galerija">
+  <div class="wrap">
+    <h2>Naši radovi</h2>
+    <p class="lead">Mali deo onoga što svakodnevno stvaramo u salonu.</p>
+    <div class="gallery">
+      <div class="g g1">Blond lokne</div>
+      <div class="g g2">Čokoladni talasi</div>
+      <div class="g g3">Svečana punđa</div>
+      <div class="g g4">Karamel balayage</div>
+      <div class="g g5">Bakarna boja</div>
+      <div class="g g6">Pravi blond</div>
+    </div>
+    <div class="ig"><a href="https://www.instagram.com/salon_overtime/" class="btn btn-ghost">📸 Više na Instagramu</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <div class="about-box">
+      <div class="big">2009</div>
+      <div>godina otvaranja</div>
+      <div class="script">Rada Balić</div>
+    </div>
+    <div>
+      <h2>O salonu</h2>
+      <p>Frizerski salon Overtime radi na Grbavici od februara 2009. godine. Salon vodi stilistkinja Rada Balić, koja se stalno usavršava na seminarima i prati nove trendove.</p>
+      <p>Radimo sa Wella Professionals preparatima, a u ponudi je i novi organski keratinski tretman.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <h2>Posetite nas</h2>
+    <p class="lead">Grbavica, Novi Sad. Zakažite termin telefonom.</p>
+    <div class="cgrid">
+      <div class="info">
+        <div class="block">
+          <h3>Adresa</h3>
+          <p>Alekse Šantića 5, Novi Sad</p>
+        </div>
+        <div class="block">
+          <h3>Telefon</h3>
+          <p><a href="tel:+38121447886"><b>021 447 886</b></a></p>
+        </div>
+        <div class="block hours">
+          <h3>Radno vreme</h3>
+          <div><span>Ponedeljak – Petak</span><span>10:00 – 19:00</span></div>
+          <div><span>Subota</span><span>09:00 – 14:00</span></div>
+          <div class="closed"><span>Nedelja</span><span>Zatvoreno</span></div>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" src="https://www.google.com/maps?q=Alekse+%C5%A0anti%C4%87a+5,+Novi+Sad&output=embed" title="Mapa"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">Overtime</span>
+  Frizerski salon · Alekse Šantića 5, Novi Sad · 021 447 886<br>
+  Od 2009. 💜
+</footer>
+
+<div class="fab">
+  <a href="tel:+38121447886" class="btn btn-primary">📞 021 447 886</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Alekse+%C5%A0anti%C4%87a+5+Novi+Sad" class="btn btn-ghost">📍 Mapa</a>
+</div>
+
+</body>
+</html>
